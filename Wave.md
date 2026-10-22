@@ -29,7 +29,7 @@ You might have heard that sound is just waves.  That's true!
 They contain a minimal 44-byte header, and then the rest is all waves.
 
 If you want to get into the nitty gritty, see the
-[Wave File Format](/Help/Wave-File-Format.md) breakdown.
+[Wave File Format](https://github.com/PoshWeb/Wave/wiki/Wave-File-Format) breakdown.
 
 `.wav` data is just a series of these amplitudes, or the amount that moves up or down.
 
