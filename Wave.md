@@ -195,8 +195,24 @@ wave note cafe speed 2 play
 This will make the sample twice as fast,
 effectively doubling all of the frequencies.
 
+Roughly speaking,
+every additional 0.5x speed will take you up a semitone
+
 ~~~PowerShell
-wave note cafe speed 1.05 play
+# We can turn a4 into a#4 by stretching time
+wave note $a4 speed 1.05 play
+~~~
+
+We can also flip the audio around by providing a negative speed
+
+~~~PowerShell
+wave note cafe speed -2 play
+~~~
+
+We can also use `reverse` or `backmask` to play backwards
+
+~~~PowerShell
+wave note cafe reverse
 ~~~
 
 ## Why Make Wave
