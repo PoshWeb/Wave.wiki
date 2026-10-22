@@ -49,7 +49,7 @@ There's not too much format (only 16 bytes).
 It only contains 6 pieces of information, and two of them are calculated.
 
 |Field|Type|Range|Description|
-|-|-|-|
+|-|-|-|-|
 |AudioFormat|`[uint16]`|0..1|The Audio Format (1 for fixed point, 3 for float)|
 |Channel Count|`[uint16]`|2..3|The number of audio channels|
 |Sample Rate|`[uint32]`|4..7|The sample rate|
