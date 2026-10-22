@@ -1,0 +1,1 @@
+If you like making waves, please [star this repo](https://github.com/PoshWeb/Wave) and consider [sponsoring](https://github.com/StartAutomating)
