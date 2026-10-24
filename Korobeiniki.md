@@ -1,6 +1,6 @@
 [Korobeiniki](https://en.wikipedia.org/wiki/Korobeiniki) is a classic, and sounds great in chiptune.
 
-This is Korobeiniki repeated four times, with alternating between a sine, triangle, square, and saw wave.
+This is Korobeiniki repeated four times, alternating between a sine, triangle, square, and saw waves.
 
 https://github.com/user-attachments/assets/c13d6fd2-95ae-4302-9266-f758c96c3af7
 
